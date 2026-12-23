@@ -1,0 +1,5 @@
+asha has score 61 and get (C)
+onkar has score 95 and get (A)
+raj has score 75 and get (B)
+sham has score 79 and get (B)
+Onkar has score 85 and get (B) | skill: Python
