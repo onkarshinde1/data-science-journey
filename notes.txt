@@ -1,0 +1,3 @@
+Python is easy
+OOP is powerful
+Practice daily
